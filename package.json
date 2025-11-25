@@ -1,0 +1,15 @@
+{
+  "name": "react-pnpm-workspaces",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev:web": "pnpm --filter web dev",
+    "dev:mobile": "pnpm --filter mobile start",
+    "build:web": "pnpm --filter web build",
+    "build:mobile": "pnpm --filter mobile build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
